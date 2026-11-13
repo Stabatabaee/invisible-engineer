@@ -1,0 +1,13 @@
+{
+  "start_url": "https://www.childrenscolorado.org/careers/job-search/",
+  "job_link_signature": "div>div.text-search-result>h3.h4>a",
+  "next_control": {
+    "text": "Next",
+    "sig": "nav>ul.chco-pagination>li.chco-page-item>a.chco-page-link",
+    "aria": "Next"
+  },
+  "model": "qwen3.6:35b-a3b",
+  "page_param": "p",
+  "learned_at": "2026-10-03",
+  "learned_from": "https://www.childrenscolorado.org"
+}

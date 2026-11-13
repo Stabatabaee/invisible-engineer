@@ -1,0 +1,12 @@
+{
+  "start_url": "https://nationwidechildrens.wd5.myworkdayjobs.com/NCHCareers",
+  "job_link_signature": "div.css-b3pn3b>div.css-b3pn3b>h3>a.css-19uc56f",
+  "next_control": {
+    "text": "next",
+    "sig": "div.css-3z7fsk>nav.css-qnaoii>div.css-19yi5fs>button.css-1hdp8t0",
+    "aria": "next"
+  },
+  "model": "qwen3.6:35b-a3b",
+  "learned_at": "2026-10-02",
+  "learned_from": "https://www.nationwidechildrens.org"
+}

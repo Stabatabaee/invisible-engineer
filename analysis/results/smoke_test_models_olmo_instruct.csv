@@ -1,0 +1,13 @@
+model,think,case,title,expected,predicted,role_category,ie_explicit,valid_json,seconds,completion_tokens,first_call_incl_load
+olmo-3:7b-instruct,False,0,Performance Improvement Specialist,relevant,relevant,process_performance_quality_improvement,False,True,6.34,84,True
+olmo-3:7b-instruct,False,1,"Coordinator, Perioperative Services",relevant,relevant,operations_capacity_analytics,True,True,1.99,81,False
+olmo-3:7b-instruct,False,2,Data Governance Analyst,relevant,relevant,data_analytics_bi_decision_support,False,True,2.12,85,False
+olmo-3:7b-instruct,False,3,Registered Nurse - Med/Surg,not_relevant,not_relevant,not_ise,False,True,1.74,72,False
+olmo-3:7b-instruct,False,4,Phlebotomy Technician,not_relevant,not_relevant,not_ise,False,True,1.55,66,False
+olmo-3:7b-instruct,False,5,Senior Software Engineer,not_relevant,not_relevant,not_ise,False,True,1.99,85,False
+olmo-3.1:32b-instruct,False,0,Performance Improvement Specialist,relevant,relevant,operations_capacity_analytics,False,True,12.06,78,True
+olmo-3.1:32b-instruct,False,1,"Coordinator, Perioperative Services",relevant,relevant,operations_capacity_analytics,True,True,5.47,92,False
+olmo-3.1:32b-instruct,False,2,Data Governance Analyst,relevant,relevant,data_analytics_bi_decision_support,False,True,5.61,93,False
+olmo-3.1:32b-instruct,False,3,Registered Nurse - Med/Surg,not_relevant,not_relevant,not_ise,False,True,4.02,64,False
+olmo-3.1:32b-instruct,False,4,Phlebotomy Technician,not_relevant,not_relevant,not_ise,False,True,4.34,70,False
+olmo-3.1:32b-instruct,False,5,Senior Software Engineer,not_relevant,not_relevant,not_ise,False,True,4.43,70,False

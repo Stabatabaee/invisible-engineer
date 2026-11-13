@@ -1,0 +1,12 @@
+{
+  "start_url": "https://careers.seattlechildrens.org/us/en/search-results",
+  "job_link_signature": "div>div.phw-posn-relative>h3.phw-pr-4>a.phw-g-job-title-link",
+  "next_control": {
+    "text": "Next",
+    "sig": "div>ul.phw-d-flex>li>a._pagination-list-anchor_1tcnq_185",
+    "aria": "Next"
+  },
+  "model": "qwen3.6:35b-a3b",
+  "learned_at": "2026-10-02",
+  "learned_from": "https://www.seattlechildrens.org"
+}

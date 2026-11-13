@@ -1,0 +1,10 @@
+item,share_postings,n_postings
+Unspecified / any / related field,0.7008259090533249,106
+Business / management / finance,0.2798414695975925,48
+Healthcare administration / public health,0.2383368960984942,40
+Computer science / IT / informatics,0.18006852751434352,32
+Nursing / clinical,0.059581733678264095,10
+Mathematics / statistics / data science,0.05375623690579627,12
+(other),0.05178577430780164,8
+Engineering (other or unspecified),0.03712458244324831,6
+Industrial / systems engineering,0.007820601693413164,2

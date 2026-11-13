@@ -1,0 +1,3 @@
+comparison,n,kappa,raw,silver_precision,silver_recall,silver_f1
+Claude A vs Claude B (3-class),300,0.937603993344426,0.98,,,
+Open-model panel silver vs Claude reference (binary),300,0.7474747474747475,0.96,0.7008315811382739,0.8521590487566917,0.7691224428853533

@@ -1,0 +1,11 @@
+{
+  "snapshot": "2026-10-03",
+  "postings": 6510,
+  "gemma_relevant": 344,
+  "gemma_relevant_entry_level": 66,
+  "verified": 344,
+  "verified_relevant": 275,
+  "verified_relevant_entry_level": 55,
+  "b0_list": 56,
+  "source": "data/longitudinal/curated/2026-10-03/run_report_2026_10_03.json; ise_jobs_ALL_2026_10_03.xlsx"
+}

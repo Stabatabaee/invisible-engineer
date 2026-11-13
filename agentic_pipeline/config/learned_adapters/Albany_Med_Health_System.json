@@ -1,0 +1,12 @@
+{
+  "start_url": "https://albanymed.wd5.myworkdayjobs.com/Albany_Med_System_Career_Site",
+  "job_link_signature": "div.css-b3pn3b>div.css-b3pn3b>h3>a.css-19uc56f",
+  "next_control": {
+    "text": "More",
+    "sig": "div.css-1wnbqgd>fieldset.css-1dw6sgr>div.css-1x2kh9a>button.css-jnl9bs",
+    "aria": ""
+  },
+  "model": "qwen3.6:35b-a3b",
+  "learned_at": "2026-10-02",
+  "learned_from": "https://www.albanymed.org"
+}

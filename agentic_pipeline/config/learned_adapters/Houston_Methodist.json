@@ -1,0 +1,12 @@
+{
+  "start_url": "https://www.houstonmethodistcareers.org/jobs/",
+  "job_link_signature": "ul.job-listing>li>div>a",
+  "next_control": {
+    "text": "LEARN MORE",
+    "sig": "div.flex-wrap>div.content-wrap>div.inner-wrap>a.btn",
+    "aria": ""
+  },
+  "model": "qwen3.6:35b-a3b",
+  "learned_at": "2026-10-02",
+  "learned_from": "https://www.houstonmethodist.org"
+}

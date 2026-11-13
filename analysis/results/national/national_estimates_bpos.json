@@ -1,0 +1,117 @@
+{
+  "phase1": {
+    "postings_sampled": 26787,
+    "postings_represented": 81191.9999999972,
+    "gemma_relevant": 1948,
+    "verified": 1928,
+    "flagged": 1526,
+    "flagged_weighted": 1621.1941151597,
+    "hidden_share_of_flagged": 0.8081660936886856
+  },
+  "phase2": {
+    "n": 326,
+    "positives": 210,
+    "by_cell": [
+      [
+        "C|borderline|-",
+        5,
+        4
+      ],
+      [
+        "C|not_relevant|-",
+        40,
+        0
+      ],
+      [
+        "C|relevant|confirmed",
+        5,
+        5
+      ],
+      [
+        "C|relevant|rejected",
+        6,
+        3
+      ],
+      [
+        "K|borderline|-",
+        10,
+        10
+      ],
+      [
+        "K|not_relevant|-",
+        20,
+        17
+      ],
+      [
+        "K|relevant|confirmed",
+        46,
+        42
+      ],
+      [
+        "K|relevant|rejected",
+        4,
+        4
+      ],
+      [
+        "N|borderline|-",
+        30,
+        14
+      ],
+      [
+        "N|not_relevant|-",
+        40,
+        3
+      ],
+      [
+        "N|relevant|confirmed",
+        87,
+        83
+      ],
+      [
+        "N|relevant|rejected",
+        33,
+        25
+      ]
+    ]
+  },
+  "corrected": {
+    "relevant_postings": 4272.172178565206,
+    "relevant_ci": [
+      2710.430254322326,
+      6271.412096290796
+    ],
+    "prevalence": 0.05261814191749622,
+    "hidden_share": 0.8766209554044346,
+    "hidden_share_ci": [
+      0.8040912612933198,
+      0.9149274712963673
+    ],
+    "hidden_share_lower95_one_sided": 0.8161939022335838,
+    "zero_cell_upper_sensitivity": {
+      "relevant_postings": 8379.243606342061,
+      "hidden_share": 0.9370949758113987
+    }
+  },
+  "cascade_vs_reference": {
+    "pending_verification": 20,
+    "precision": 0.9485853591548388,
+    "recall": 0.3503862916935737,
+    "f1": 0.5117452811722184,
+    "precision_ci": [
+      0.9100362610553427,
+      0.9824168260300221
+    ],
+    "recall_ci": [
+      0.2395613000280154,
+      0.5550745128726472
+    ]
+  },
+  "systems": {
+    "n_full_scale": 66,
+    "median_relevant_per_1000": 53.00103967111869,
+    "iqr_relevant_per_1000": [
+      39.23966231120444,
+      85.39462597992832
+    ]
+  }
+}

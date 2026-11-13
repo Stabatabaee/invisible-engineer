@@ -1,0 +1,816 @@
+sites:
+- hospital: Children’s Hospital of Philadelphia
+  homepage: https://www.chop.edu
+  listing_url: https://careers.chop.edu/us/en/search-results
+  ats: phenom
+  adapter: phenom
+- hospital: Northwell Health
+  homepage: https://www.northwell.edu
+  listing_url: https://jobs.northwell.edu/job-search-results/
+  ats: wordpress_jobsearch
+  adapter: cws_mcloud
+- hospital: New York-Presbyterian
+  homepage: https://www.nyp.org
+  listing_url: https://careers.nyp.org/us/en/search-results
+  ats: phenom
+  adapter: phenom
+- hospital: Memorial Sloan Kettering
+  homepage: https://www.mskcc.org
+  listing_url: https://careers.mskcc.org/search-jobs/
+  ats: custom_umbraco
+  adapter: sitemap
+  adapter_args:
+    sitemap_url: https://careers.mskcc.org/sitemap.xml
+    job_pattern: /vacancies/\d+
+- hospital: NYU Langone Health
+  homepage: https://nyulangone.org
+  listing_url: https://jobs.nyulangone.org/job-search-results/
+  ats: wordpress_jobsearch
+  note: results rendered server-side (no API call observed) -> agentic Navigator
+- hospital: Montefiore Medical Center
+  homepage: https://www.montefiore.org
+  listing_url: https://montefiore.wd12.myworkdayjobs.com/en-US/MMC
+  ats: workday
+  adapter: workday
+- hospital: Hackensack Meridian Health
+  homepage: https://www.hackensackmeridianhealth.org
+  listing_url: https://jobs.hackensackmeridianhealth.org/job-search-results/
+  ats: talentbrew
+  adapter: sitemap
+  adapter_args:
+    sitemap_url: https://jobs.hackensackmeridianhealth.org/sitemap.xml
+    job_pattern: /job/[^/]+/[^/]+/\d+/\d+
+  note: baseline URL (/job-search-results/) now an error page; /search-jobs/ pagination
+    disallowed by robots.txt; sitemap job pages allowed
+- hospital: Holy Name
+  homepage: https://www.holyname.org
+  listing_url: https://www.holyname.org/careers/search.aspx
+  ats: custom
+  adapter: excluded
+  note: old URL 404; new careers.holyname.org is behind a Cloudflare bot challenge
+    (403 even for robots.txt); not circumvented
+- hospital: New Bridge Medical Center
+  homepage: https://www.newbridgehealth.org
+  listing_url: https://recruiting.ultipro.com/BER1003BRMC/JobBoard/7362b0d4-9214-406f-86b5-85f44c6f1238/
+  ats: ukg_ultipro
+  adapter: excluded
+  note: robots.txt on recruiting.ultipro.com disallows all paths; excluded on compliance
+    grounds
+- hospital: Valley Health System
+  homepage: https://www.valleyhealth.com
+  listing_url: https://www.valleyhealthcareers.com/job-search-results/
+  ats: wordpress_jobsearch
+  adapter: cws_mcloud
+- hospital: St. Joseph’s Wayne Hospital
+  homepage: https://www.stjosephshealth.org
+  listing_url: https://jobs.stjosephshealth.org/
+  ats: talentbrew
+  adapter: sitemap
+  adapter_args:
+    sitemap_url: https://jobs.stjosephshealth.org/sitemap.xml
+    job_pattern: /job/[^/]+/[^/]+/\d+/\d+
+  note: old iCIMS board (careers-stjosephshealth.icims.com) returns "Site Not Found";
+    the baseline has queried a dead board since April. New site discovered by the
+    Navigator from the homepage (2026-10-02); /search-jobs/ disallowed by robots.txt,
+    so sitemap job pages are used.
+- hospital: Englewood Hospital
+  homepage: https://www.englewoodhealth.org
+  listing_url: https://careers.englewoodhealth.org/search/
+  ats: successfactors
+  adapter: sitemap
+  adapter_args:
+    sitemap_url: https://careers.englewoodhealth.org/sitemap.xml
+    job_pattern: /job/
+  note: site JSON feed (/services/) is disallowed by robots.txt; job pages are allowed
+- hospital: St. Mary’s Hospital for Children
+  homepage: https://www.stmaryskids.org
+  listing_url: https://www.stmaryskids.org/careers/
+  ats: ukg_kronos
+  adapter: excluded
+  note: careers page links to UKG/Kronos board, which robots.txt disallows (found
+    by Navigator 2026-10-02)
+- hospital: Cleveland Clinic
+  homepage: https://my.clevelandclinic.org
+  region: Midwest
+  type: academic
+  listing_url: https://jobs.clevelandclinic.org/job-search-results/
+  ats: wordpress_jobsearch
+  adapter: cws_mcloud
+- hospital: Mayo Clinic
+  homepage: https://www.mayoclinic.org
+  region: Midwest
+  type: academic
+  listing_url: https://jobs.mayoclinic.org
+  ats: unknown
+- hospital: Johns Hopkins Medicine
+  homepage: https://www.hopkinsmedicine.org
+  region: South
+  type: academic
+  listing_url: https://jobs.hopkinsmedicine.org/jobs/
+  ats: unknown
+- hospital: Mass General Brigham
+  homepage: https://www.massgeneralbrigham.org
+  region: Northeast
+  type: academic
+  listing_url: https://massgeneralbrigham.wd1.myworkdayjobs.com/en-US/MGBExternal
+  ats: workday
+  adapter: workday
+- hospital: UCLA Health
+  homepage: https://www.uclahealth.org
+  region: West
+  type: academic
+  listing_url: https://www.uclahealthcareers.org/job-search-results/
+  ats: wordpress_jobsearch
+  adapter: cws_mcloud
+- hospital: Cedars-Sinai
+  homepage: https://www.cedars-sinai.org
+  region: West
+  type: academic
+  listing_url: https://www.cedars-sinai.org
+  ats: unknown
+  note: discovery agent_failed; Navigator retries from homepage each run
+- hospital: Stanford Health Care
+  homepage: https://stanfordhealthcare.org
+  region: West
+  type: academic
+  listing_url: https://careers.stanfordhealthcare.org/us/en/search-results
+  ats: phenom
+  adapter: phenom
+- hospital: UCSF Health
+  homepage: https://www.ucsfhealth.org
+  region: West
+  type: academic
+  listing_url: https://careers.ucsf.edu/
+  ats: unknown
+- hospital: Penn Medicine
+  homepage: https://www.pennmedicine.org
+  region: Northeast
+  type: academic
+  listing_url: https://www.pennmedicine.org
+  ats: unknown
+  adapter: excluded
+- hospital: Mount Sinai Health System
+  homepage: https://www.mountsinai.org
+  region: Northeast
+  type: academic
+  listing_url: https://careers.mountsinai.org/jobs
+  ats: unknown
+- hospital: Northwestern Medicine
+  homepage: https://www.nm.org
+  region: Midwest
+  type: academic
+  listing_url: https://www.nm.org
+  ats: unknown
+  note: discovery agent_failed; Navigator retries from homepage each run
+- hospital: Michigan Medicine
+  homepage: https://www.uofmhealth.org
+  region: Midwest
+  type: academic
+  listing_url: https://www.uofmhealth.org
+  ats: unknown
+  note: discovery agent_failed; Navigator retries from homepage each run
+- hospital: Houston Methodist
+  homepage: https://www.houstonmethodist.org
+  region: South
+  type: academic
+  listing_url: https://www.houstonmethodistcareers.org/jobs/
+  ats: unknown
+- hospital: Rush University System for Health
+  homepage: https://www.rush.edu
+  region: Midwest
+  type: academic
+  listing_url: https://www.rush.edu
+  ats: unknown
+  note: discovery agent_failed; Navigator retries from homepage each run
+- hospital: BJC HealthCare
+  homepage: https://www.bjc.org
+  region: Midwest
+  type: academic
+  listing_url: https://www.bjccareers.org/jobs
+  ats: unknown
+- hospital: Vanderbilt University Medical Center
+  homepage: https://www.vumc.org
+  region: South
+  type: academic
+  listing_url: https://vumc.wd1.myworkdayjobs.com/en-US/vumccareers
+  ats: workday
+  adapter: workday
+- hospital: Duke Health
+  homepage: https://www.dukehealth.org
+  region: South
+  type: academic
+  listing_url: https://careers.dukehealth.org/us/en/search-results
+  ats: phenom
+  adapter: phenom
+- hospital: UPMC
+  homepage: https://www.upmc.com
+  region: Northeast
+  type: academic
+  listing_url: https://careers.upmc.com/job-search-results/
+  ats: wordpress_jobsearch
+  adapter: cws_mcloud
+- hospital: Yale New Haven Health
+  homepage: https://www.ynhhs.org
+  region: Northeast
+  type: academic
+  listing_url: https://jobs.ynhhs.org
+  ats: unknown
+- hospital: Kaiser Permanente
+  homepage: https://healthy.kaiserpermanente.org
+  region: West
+  type: system
+  listing_url: https://healthy.kaiserpermanente.org
+  ats: unknown
+  note: discovery agent_failed; Navigator retries from homepage each run
+- hospital: HCA Healthcare
+  homepage: https://hcahealthcare.com
+  region: South
+  type: system
+  listing_url: https://hcahealthcare.com
+  ats: unknown
+  note: discovery agent_failed; Navigator retries from homepage each run
+- hospital: CommonSpirit Health
+  homepage: https://www.commonspirit.org
+  region: West
+  type: system
+  listing_url: https://careers.commonspirit.org
+  ats: unknown
+- hospital: Ascension
+  homepage: https://healthcare.ascension.org
+  region: Midwest
+  type: system
+  listing_url: https://jobs.ascension.org/us/en/search-results
+  ats: phenom
+  adapter: phenom
+- hospital: Trinity Health
+  homepage: https://www.trinity-health.org
+  region: Midwest
+  type: system
+  listing_url: https://jobs.trinity-health.org/search-results
+  ats: phenom
+  adapter: phenom
+- hospital: Providence
+  homepage: https://www.providence.org
+  region: West
+  type: system
+  listing_url: https://providence.jobs/jobs/
+  ats: unknown
+- hospital: Advocate Health
+  homepage: https://www.advocatehealth.org
+  region: South
+  type: system
+  listing_url: https://careers.advocatehealth.org/job-search-results/
+  ats: wordpress_jobsearch
+  adapter: cws_mcloud
+- hospital: AdventHealth
+  homepage: https://www.adventhealth.com
+  region: South
+  type: system
+  listing_url: https://jobs.adventhealth.com/job-search-results/
+  ats: wordpress_jobsearch
+  adapter: cws_mcloud
+- hospital: Intermountain Health
+  homepage: https://intermountainhealthcare.org
+  region: West
+  type: system
+  listing_url: https://imh.wd108.myworkdayjobs.com/en-US/IntermountainCareers
+  ats: workday
+  adapter: workday
+- hospital: Banner Health
+  homepage: https://www.bannerhealth.com
+  region: West
+  type: system
+  listing_url: https://bannerhealth.wd108.myworkdayjobs.com/en-US/Careers
+  ats: workday
+  adapter: workday
+- hospital: Sutter Health
+  homepage: https://www.sutterhealth.org
+  region: West
+  type: system
+  listing_url: https://jobs.sutterhealth.org/us/en/search-results
+  ats: phenom
+  adapter: phenom
+- hospital: Baylor Scott & White Health
+  homepage: https://www.bswhealth.com
+  region: South
+  type: system
+  listing_url: https://jobs.bswhealth.com/us/en/search-results
+  ats: phenom
+  adapter: phenom
+- hospital: Novant Health
+  homepage: https://www.novanthealth.org
+  region: South
+  type: system
+  listing_url: https://jobs.novanthealth.org/charlotte-region/jobs
+  ats: unknown
+- hospital: Ochsner Health
+  homepage: https://www.ochsner.org
+  region: South
+  type: system
+  listing_url: https://www.ochsner.org/careers/search-jobs
+  ats: unknown
+- hospital: Corewell Health
+  homepage: https://corewellhealth.org
+  region: Midwest
+  type: system
+  listing_url: https://spectrumhealth.wd5.myworkdayjobs.com/en-US/CorewellHealthCareers
+  ats: workday
+  adapter: workday
+- hospital: Henry Ford Health
+  homepage: https://www.henryford.com
+  region: Midwest
+  type: system
+  listing_url: https://careers.henryford.com/jobs
+  ats: unknown
+- hospital: Sanford Health
+  homepage: https://www.sanfordhealth.org
+  region: Midwest
+  type: system
+  listing_url: https://sanfordcareers.com/job-functions/physicians/jobs/
+  ats: unknown
+- hospital: Allina Health
+  homepage: https://www.allinahealth.org
+  region: Midwest
+  type: system
+  listing_url: https://allina.wd5.myworkdayjobs.com/en-US/External
+  ats: workday
+  adapter: workday
+- hospital: Fairview Health Services
+  homepage: https://www.fairview.org
+  region: Midwest
+  type: system
+  listing_url: https://careers.fairview.org/jobs?page=1&tags2=Range
+  ats: unknown
+- hospital: Geisinger
+  homepage: https://www.geisinger.org
+  region: Northeast
+  type: system
+  listing_url: https://geisinger.wd5.myworkdayjobs.com/en-US/GeisingerExternal
+  ats: workday
+  adapter: workday
+- hospital: Jefferson Health
+  homepage: https://www.jeffersonhealth.org
+  region: Northeast
+  type: academic
+  listing_url: https://jeffersonhealth.wd5.myworkdayjobs.com/en-US/ThomasJeffersonExternal
+  ats: workday
+  adapter: workday
+- hospital: ChristianaCare
+  homepage: https://christianacare.org
+  region: Northeast
+  type: system
+  listing_url: https://careers.christianacare.org/job-search/
+  ats: unknown
+- hospital: RWJBarnabas Health
+  homepage: https://www.rwjbh.org
+  region: Northeast
+  type: system
+  listing_url: https://www.rwjbh.org
+  ats: unknown
+  note: discovery agent_failed; Navigator retries from homepage each run
+- hospital: Atlantic Health System
+  homepage: https://www.atlantichealth.org
+  region: Northeast
+  type: system
+  listing_url: https://www.atlantichealth.org
+  ats: unknown
+  note: discovery agent_failed; Navigator retries from homepage each run
+- hospital: Virtua Health
+  homepage: https://www.virtua.org
+  region: Northeast
+  type: system
+  listing_url: https://virtua.wd1.myworkdayjobs.com/en-US/Virtua_Health_External_Career_Site
+  ats: workday
+  adapter: workday
+- hospital: NYC Health + Hospitals
+  homepage: https://www.nychealthandhospitals.org
+  region: Northeast
+  type: public
+  listing_url: https://www.nychealthandhospitals.org
+  ats: unknown
+  note: discovery agent_failed; Navigator retries from homepage each run
+- hospital: University of Rochester Medical Center
+  homepage: https://www.urmc.rochester.edu
+  region: Northeast
+  type: academic
+  listing_url: https://rochester.wd5.myworkdayjobs.com/en-US/UR_Staff
+  ats: workday
+  adapter: workday
+- hospital: Albany Med Health System
+  homepage: https://www.albanymed.org
+  region: Northeast
+  type: academic
+  listing_url: https://albanymed.wd5.myworkdayjobs.com/en-US/Albany_Med_System_Career_Site
+  ats: workday
+  adapter: workday
+- hospital: UHS (United Health Services)
+  homepage: https://www.nyuhs.org
+  region: Northeast
+  type: community
+  listing_url: https://nyuhs.wd12.myworkdayjobs.com/en-US/nyuhscareers1
+  ats: workday
+  adapter: workday
+- hospital: Guthrie
+  homepage: https://www.guthrie.org
+  region: Northeast
+  type: community
+  listing_url: https://www.guthrie.org
+  ats: unknown
+  note: discovery agent_failed; Navigator retries from homepage each run
+- hospital: Brown University Health
+  homepage: https://www.brownhealth.org
+  region: Northeast
+  type: academic
+  listing_url: https://brownhealth.wd12.myworkdayjobs.com/en-US/External_Careers
+  ats: workday
+  adapter: workday
+- hospital: Hartford HealthCare
+  homepage: https://hartfordhealthcare.org
+  region: Northeast
+  type: system
+  listing_url: https://www.hhccareers.org/us/en/search-results
+  ats: phenom
+  adapter: phenom
+- hospital: Beth Israel Lahey Health
+  homepage: https://www.bilh.org
+  region: Northeast
+  type: system
+  listing_url: https://jobs.bilh.org/search-jobs
+  ats: unknown
+- hospital: Boston Children's Hospital
+  homepage: https://www.childrenshospital.org
+  region: Northeast
+  type: pediatric
+  listing_url: https://jobs.bostonchildrens.org/job-search-results/
+  ats: wordpress_jobsearch
+  adapter: cws_mcloud
+- hospital: Dartmouth Health
+  homepage: https://www.dartmouth-health.org
+  region: Northeast
+  type: academic
+  listing_url: https://www.dartmouth-health.org
+  ats: unknown
+  note: discovery agent_failed; Navigator retries from homepage each run
+- hospital: MaineHealth
+  homepage: https://www.mainehealth.org
+  region: Northeast
+  type: system
+  listing_url: https://www.mainehealth.org
+  ats: unknown
+  note: discovery agent_failed; Navigator retries from homepage each run
+- hospital: Inova Health
+  homepage: https://www.inova.org
+  region: South
+  type: system
+  listing_url: https://www.inova.org
+  ats: unknown
+  note: discovery agent_failed; Navigator retries from homepage each run
+- hospital: Sentara Health
+  homepage: https://www.sentara.com
+  region: South
+  type: system
+  listing_url: https://www.sentaracareers.com/search-jobs/
+  ats: wordpress_jobsearch
+  adapter: cws_mcloud
+- hospital: VCU Health
+  homepage: https://www.vcuhealth.org
+  region: South
+  type: academic
+  listing_url: https://careers.vcuhealth.org/us/en/search-results
+  ats: phenom
+  adapter: phenom
+- hospital: UVA Health
+  homepage: https://uvahealth.com
+  region: South
+  type: academic
+  listing_url: https://careers.uvahealth.org/us/en
+  ats: unknown
+- hospital: MedStar Health
+  homepage: https://www.medstarhealth.org
+  region: South
+  type: system
+  listing_url: https://careers.medstarhealth.org/careers-home/jobs
+  ats: unknown
+- hospital: University of Maryland Medical System
+  homepage: https://www.umms.org
+  region: South
+  type: academic
+  listing_url: https://careers.umms.org/us/en/search-results
+  ats: phenom
+  adapter: phenom
+- hospital: WakeMed
+  homepage: https://www.wakemed.org
+  region: South
+  type: community
+  listing_url: https://jobs.wakemed.org/jobs
+  ats: unknown
+- hospital: UNC Health
+  homepage: https://www.unchealth.org
+  region: South
+  type: academic
+  listing_url: https://www.unchealth.org
+  ats: unknown
+  note: discovery agent_failed; Navigator retries from homepage each run
+- hospital: Prisma Health
+  homepage: https://www.prismahealth.org
+  region: South
+  type: system
+  listing_url: https://careers.prismahealth.org/jobs/
+  ats: unknown
+- hospital: MUSC Health
+  homepage: https://muschealth.org
+  region: South
+  type: academic
+  listing_url: https://musc.career-pages.com/jobs/search
+  ats: unknown
+- hospital: Emory Healthcare
+  homepage: https://www.emoryhealthcare.org
+  region: South
+  type: academic
+  listing_url: https://www.emoryhealthcare.org
+  ats: workday
+  note: discovery agent_failed; Navigator retries from homepage each run
+- hospital: Piedmont
+  homepage: https://www.piedmont.org
+  region: South
+  type: system
+  listing_url: https://piedmontcareers.org/search
+  ats: unknown
+- hospital: Orlando Health
+  homepage: https://www.orlandohealth.com
+  region: South
+  type: system
+  listing_url: https://careers.orlandohealth.com
+  ats: unknown
+- hospital: Baptist Health South Florida
+  homepage: https://baptisthealth.net
+  region: South
+  type: system
+  listing_url: https://careers.baptisthealth.net/us/en
+  ats: unknown
+- hospital: Tampa General Hospital
+  homepage: https://www.tgh.org
+  region: South
+  type: academic
+  listing_url: https://www.tgh.org
+  ats: unknown
+  note: discovery agent_failed; Navigator retries from homepage each run
+- hospital: UAB Medicine
+  homepage: https://www.uabmedicine.org
+  region: South
+  type: academic
+  listing_url: https://careers.uabmedicine.org/us/en/search-results
+  ats: phenom
+  adapter: phenom
+- hospital: Ohio State Wexner Medical Center
+  homepage: https://wexnermedical.osu.edu
+  region: Midwest
+  type: academic
+  listing_url: https://osu.wd1.myworkdayjobs.com/en-US/OSUCareers
+  ats: workday
+  adapter: workday
+- hospital: OhioHealth
+  homepage: https://www.ohiohealth.com
+  region: Midwest
+  type: system
+  listing_url: https://www.ohiohealth.com
+  ats: unknown
+  note: discovery agent_failed; Navigator retries from homepage each run
+- hospital: Cincinnati Children's
+  homepage: https://www.cincinnatichildrens.org
+  region: Midwest
+  type: pediatric
+  listing_url: https://cincinnatichildrens.wd5.myworkdayjobs.com/en-US/careersatcincinnatichildrens
+  ats: workday
+  adapter: workday
+- hospital: Nationwide Children's Hospital
+  homepage: https://www.nationwidechildrens.org
+  region: Midwest
+  type: pediatric
+  listing_url: https://nationwidechildrens.wd5.myworkdayjobs.com/en-US/NCHCareers
+  ats: workday
+  adapter: workday
+- hospital: University Hospitals
+  homepage: https://www.uhhospitals.org
+  region: Midwest
+  type: academic
+  listing_url: https://careers.uhhospitals.org/job-search-results
+  ats: wordpress_jobsearch
+  adapter: cws_mcloud
+- hospital: IU Health
+  homepage: https://iuhealth.org
+  region: Midwest
+  type: academic
+  listing_url: https://iuhealth.org
+  ats: unknown
+  note: discovery agent_failed; Navigator retries from homepage each run
+- hospital: Froedtert ThedaCare Health
+  homepage: https://www.froedtert.com
+  region: Midwest
+  type: academic
+  listing_url: https://jobs.froedtert.com/froedtert-hospital-search-results
+  ats: phenom
+  adapter: phenom
+- hospital: UW Health
+  homepage: https://www.uwhealth.org
+  region: Midwest
+  type: academic
+  listing_url: https://www.uwhealth.org
+  ats: unknown
+  note: discovery agent_failed; Navigator retries from homepage each run
+- hospital: University of Iowa Health Care
+  homepage: https://uihc.org
+  region: Midwest
+  type: academic
+  listing_url: https://uihc.org
+  ats: unknown
+  note: discovery agent_failed; Navigator retries from homepage each run
+- hospital: Nebraska Medicine
+  homepage: https://www.nebraskamed.com
+  region: Midwest
+  type: academic
+  listing_url: https://nebraskamed.wd5.myworkdayjobs.com/en-US/NM
+  ats: workday
+  adapter: workday
+- hospital: The University of Kansas Health System
+  homepage: https://www.kansashealthsystem.com
+  region: Midwest
+  type: academic
+  listing_url: https://www.kansashealthsystem.com
+  ats: unknown
+  adapter: excluded
+- hospital: Mercy
+  homepage: https://www.mercy.net
+  region: Midwest
+  type: system
+  listing_url: https://careers.mercy.net/jobs
+  ats: unknown
+- hospital: SSM Health
+  homepage: https://www.ssmhealth.com
+  region: Midwest
+  type: system
+  listing_url: https://www.ssmhealth.com
+  ats: unknown
+  adapter: excluded
+- hospital: UT Southwestern Medical Center
+  homepage: https://utswmed.org
+  region: South
+  type: academic
+  listing_url: https://jobs.utsouthwestern.edu/job-search-results/
+  ats: wordpress_jobsearch
+  adapter: cws_mcloud
+- hospital: MD Anderson Cancer Center
+  homepage: https://www.mdanderson.org
+  region: South
+  type: academic
+  listing_url: https://www.mdanderson.org
+  ats: unknown
+  note: discovery agent_failed; Navigator retries from homepage each run
+- hospital: Texas Children's Hospital
+  homepage: https://www.texaschildrens.org
+  region: South
+  type: pediatric
+  listing_url: https://www.texaschildrens.org
+  ats: unknown
+  note: discovery agent_failed; Navigator retries from homepage each run
+- hospital: Memorial Hermann
+  homepage: https://memorialhermann.org
+  region: South
+  type: system
+  listing_url: https://jobs.memorialhermann.org/us/en
+  ats: unknown
+- hospital: Children's Hospital Colorado
+  homepage: https://www.childrenscolorado.org
+  region: West
+  type: pediatric
+  listing_url: https://www.childrenscolorado.org
+  ats: unknown
+  note: discovery agent_failed; Navigator retries from homepage each run
+- hospital: UCHealth
+  homepage: https://www.uchealth.org
+  region: West
+  type: academic
+  listing_url: https://www.uchealth.org
+  ats: unknown
+  note: discovery agent_failed; Navigator retries from homepage each run
+- hospital: University of Utah Health
+  homepage: https://healthcare.utah.edu
+  region: West
+  type: academic
+  listing_url: https://healthcare.utah.edu
+  ats: unknown
+  note: discovery agent_failed; Navigator retries from homepage each run
+- hospital: Seattle Children's
+  homepage: https://www.seattlechildrens.org
+  region: West
+  type: pediatric
+  listing_url: https://careers.seattlechildrens.org/us/en/search-results
+  ats: phenom
+  adapter: phenom
+- hospital: UW Medicine
+  homepage: https://www.uwmedicine.org
+  region: West
+  type: academic
+  listing_url: https://www.uwmedicine.org
+  ats: unknown
+  note: discovery agent_failed; Navigator retries from homepage each run
+- hospital: OHSU
+  homepage: https://www.ohsu.edu
+  region: West
+  type: academic
+  listing_url: https://www.ohsu.edu
+  ats: unknown
+  note: discovery agent_failed; Navigator retries from homepage each run
+- hospital: UC San Diego Health
+  homepage: https://health.ucsd.edu
+  region: West
+  type: academic
+  listing_url: https://employment.ucsd.edu/jobs
+  ats: unknown
+- hospital: Sharp HealthCare
+  homepage: https://www.sharp.com
+  region: West
+  type: system
+  listing_url: https://sharp.wd1.myworkdayjobs.com/en-US/External
+  ats: workday
+  adapter: workday
+- hospital: Scripps Health
+  homepage: https://www.scripps.org
+  region: West
+  type: system
+  listing_url: https://careers.scripps.org/job-search-results/
+  ats: wordpress_jobsearch
+  adapter: cws_mcloud
+- hospital: Children's Hospital Los Angeles
+  homepage: https://www.chla.org
+  region: West
+  type: pediatric
+  listing_url: https://www.chla.org
+  ats: unknown
+  note: discovery agent_failed; Navigator retries from homepage each run
+- hospital: Lurie Children's
+  homepage: https://www.luriechildrens.org
+  region: Midwest
+  type: pediatric
+  listing_url: https://jobs.luriechildrens.org/us/en/search-results
+  ats: phenom
+  adapter: phenom
+- hospital: Nemours Children's Health
+  homepage: https://www.nemours.org
+  region: Northeast
+  type: pediatric
+  listing_url: https://www.nemours.org
+  ats: unknown
+  note: discovery agent_failed; Navigator retries from homepage each run
+- hospital: Hospital for Special Surgery
+  homepage: https://www.hss.edu
+  region: Northeast
+  type: specialty
+  listing_url: https://www.hss.edu
+  ats: unknown
+  note: discovery agent_failed; Navigator retries from homepage each run
+- hospital: Stony Brook Medicine
+  homepage: https://www.stonybrookmedicine.edu
+  region: Northeast
+  type: academic
+  listing_url: 'https://stonybrooku.taleo.net/careersection/11external/jobsearch.ftl?lang=en&radiusType=K&; '
+  ats: unknown
+- hospital: Catholic Health (Long Island)
+  homepage: https://www.chsli.org
+  region: Northeast
+  type: system
+  listing_url: https://jobs.chsli.org/jobs
+  ats: unknown
+- hospital: WMCHealth
+  homepage: https://www.wmchealth.org
+  region: Northeast
+  type: system
+  listing_url: https://wmchealthjobs.org/
+  ats: unknown
+- hospital: St. Luke's University Health Network
+  homepage: https://www.slhn.org
+  region: Northeast
+  type: system
+  listing_url: https://sluhn.wd1.myworkdayjobs.com/en-US/SLUHN
+  ats: workday
+  adapter: workday
+- hospital: Penn State Health
+  homepage: https://www.pennstatehealth.org
+  region: Northeast
+  type: academic
+  listing_url: https://www.pennstatehealth.org
+  ats: unknown
+  note: discovery agent_failed; Navigator retries from homepage each run
+- hospital: Allegheny Health Network
+  homepage: https://www.ahn.org
+  region: Northeast
+  type: system
+  listing_url: https://www.ahn.org
+  ats: unknown
+  note: discovery agent_failed; Navigator retries from homepage each run
+- hospital: Main Line Health
+  homepage: https://www.mainlinehealth.org
+  region: Northeast
+  type: system
+  listing_url: https://careers.mainlinehealth.org/job-search/
+  ats: unknown

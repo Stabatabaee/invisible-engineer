@@ -1,0 +1,12 @@
+{
+  "start_url": "https://careers.uvahealth.org/us/en",
+  "job_link_signature": "div.jw-job-info>div>h3>a.phw-td-none",
+  "next_control": {
+    "text": "View more",
+    "sig": "div>div.phw-posn-relative>div.phw-mt-4>button.phw-btn",
+    "aria": "View more Be the First to Apply "
+  },
+  "model": "qwen3.6:35b-a3b",
+  "learned_at": "2026-10-02",
+  "learned_from": "https://uvahealth.com"
+}

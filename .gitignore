@@ -1,0 +1,10 @@
+# environments and caches
+.venv/
+__pycache__/
+*.pyc
+# run outputs: posting text and model call logs are not committed
+data/*
+!data/README.md
+agentic_pipeline/runs/
+outputs/
+*.log

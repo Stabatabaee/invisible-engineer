@@ -1,0 +1,13 @@
+{
+  "start_url": "https://careers.prismahealth.org/jobs/",
+  "job_link_signature": "div.flex-1>div.flex>h2.text-display-xs>a.focus-styles",
+  "next_control": {
+    "text": "Next",
+    "sig": "section.w-full>nav.mt-6>div.w-full>button.relative",
+    "aria": "Next page"
+  },
+  "model": "qwen3.6:35b-a3b",
+  "page_param": "page",
+  "learned_at": "2026-10-02",
+  "learned_from": "https://careers.prismahealth.org"
+}

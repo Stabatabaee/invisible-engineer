@@ -1,0 +1,12 @@
+{
+  "start_url": "https://jobs.froedtert.com/froedtert-hospital-search-results",
+  "job_link_signature": "li.jobs-list-item>div.information>span>a.au-target",
+  "next_control": {
+    "text": "View next page",
+    "sig": "div.pagination-block>ul.pagination>li>a.au-target",
+    "aria": "View next page"
+  },
+  "model": "qwen3.6:35b-a3b",
+  "learned_at": "2026-10-02",
+  "learned_from": "https://www.froedtert.com"
+}

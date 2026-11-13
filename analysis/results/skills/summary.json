@@ -1,0 +1,281 @@
+{
+  "pilot": {
+    "postings": 158,
+    "postings_weighted": 255.73479872840002,
+    "share_with_any_isebok_skill": 1.0,
+    "share_with_technical_isebok_skill_excl_soft": 1.0,
+    "share_with_core_technical_area_excl_EM_soft": 1.0,
+    "share_with_required_core_technical_area": 1.0,
+    "share_with_2plus_core_technical_areas": 0.9887430733200396,
+    "soft_skill_share_of_mentions": 0.07237892496008515,
+    "mean_share_of_technical_skills_inside_isebok": 0.8250952771895084,
+    "mean_core_technical_areas": 4.243071450994505,
+    "share_with_3plus_core_technical_areas": 0.8915865810317621,
+    "share_naming_a_degree_field": 0.9189673958693103,
+    "share_accepting_ise_degree": 0.007820601693413164,
+    "share_accepting_any_engineering_degree": 0.041034883289954895,
+    "share_ise_degree_among_naming_a_field": 0.008510205833815416,
+    "outside_isebok_share_of_skill_mentions": 0.1660457690260777,
+    "mean_skills_per_posting": 11.89240506329114,
+    "top_knowledge_areas": [
+      [
+        "Engineering Management",
+        0.955
+      ],
+      [
+        "Outside ISEBoK",
+        0.943
+      ],
+      [
+        "Operations Engineering & Management",
+        0.879
+      ],
+      [
+        "Information Engineering",
+        0.786
+      ],
+      [
+        "Quality & Reliability Engineering",
+        0.564
+      ]
+    ],
+    "top_tools": [
+      [
+        "(other)",
+        0.752
+      ],
+      [
+        "Epic (any module)",
+        0.376
+      ],
+      [
+        "Excel",
+        0.332
+      ],
+      [
+        "PowerPoint",
+        0.18
+      ],
+      [
+        "Microsoft Office (suite)",
+        0.152
+      ],
+      [
+        "Word",
+        0.132
+      ]
+    ],
+    "top_methods": [
+      [
+        "(other)",
+        0.455
+      ],
+      [
+        "Process / continuous / performance improvement",
+        0.417
+      ],
+      [
+        "Process mapping / workflow analysis",
+        0.213
+      ],
+      [
+        "Quality assurance / auditing",
+        0.182
+      ],
+      [
+        "Root cause analysis",
+        0.182
+      ],
+      [
+        "Project management",
+        0.155
+      ]
+    ]
+  },
+  "national": {
+    "postings": 1470,
+    "postings_weighted": 853.0740858886498,
+    "share_with_any_isebok_skill": 0.9964463997816636,
+    "share_with_technical_isebok_skill_excl_soft": 0.9964463997816636,
+    "share_with_core_technical_area_excl_EM_soft": 0.9964463997816636,
+    "share_with_required_core_technical_area": 0.9964463997816636,
+    "share_with_2plus_core_technical_areas": 0.983301125251619,
+    "soft_skill_share_of_mentions": 0.08286693318103941,
+    "mean_share_of_technical_skills_inside_isebok": 0.8089735361022148,
+    "mean_core_technical_areas": 4.033586448743356,
+    "share_with_3plus_core_technical_areas": 0.8840898280679028,
+    "share_naming_a_degree_field": 0.9379279890645773,
+    "share_accepting_ise_degree": 0.02078264446846415,
+    "share_accepting_any_engineering_degree": 0.07161974854809125,
+    "share_ise_degree_among_naming_a_field": 0.022158038474991325,
+    "outside_isebok_share_of_skill_mentions": 0.17944031981724728,
+    "mean_skills_per_posting": 11.91156462585034,
+    "top_knowledge_areas": [
+      [
+        "Engineering Management",
+        0.945
+      ],
+      [
+        "Outside ISEBoK",
+        0.919
+      ],
+      [
+        "Operations Engineering & Management",
+        0.894
+      ],
+      [
+        "Information Engineering",
+        0.71
+      ],
+      [
+        "Quality & Reliability Engineering",
+        0.588
+      ]
+    ],
+    "top_tools": [
+      [
+        "(other)",
+        0.731
+      ],
+      [
+        "Excel",
+        0.272
+      ],
+      [
+        "Epic (any module)",
+        0.268
+      ],
+      [
+        "Word",
+        0.173
+      ],
+      [
+        "PowerPoint",
+        0.153
+      ],
+      [
+        "Microsoft Office (suite)",
+        0.153
+      ]
+    ],
+    "top_methods": [
+      [
+        "(other)",
+        0.564
+      ],
+      [
+        "Process / continuous / performance improvement",
+        0.434
+      ],
+      [
+        "Project management",
+        0.185
+      ],
+      [
+        "Process mapping / workflow analysis",
+        0.169
+      ],
+      [
+        "Systems development (SDLC, requirements, testing)",
+        0.143
+      ],
+      [
+        "Lean",
+        0.135
+      ]
+    ]
+  },
+  "contrast": {
+    "postings": 150,
+    "postings_weighted": 150.0,
+    "share_with_any_isebok_skill": 0.7066666666666667,
+    "share_with_technical_isebok_skill_excl_soft": 0.7,
+    "share_with_core_technical_area_excl_EM_soft": 0.6733333333333333,
+    "share_with_required_core_technical_area": 0.66,
+    "share_with_2plus_core_technical_areas": 0.5266666666666666,
+    "soft_skill_share_of_mentions": 0.13355048859934854,
+    "mean_share_of_technical_skills_inside_isebok": 0.33889098019532804,
+    "mean_core_technical_areas": 1.9466666666666668,
+    "share_with_3plus_core_technical_areas": 0.36666666666666664,
+    "share_naming_a_degree_field": 0.8333333333333334,
+    "share_accepting_ise_degree": 0.0,
+    "share_accepting_any_engineering_degree": 0.013333333333333334,
+    "share_ise_degree_among_naming_a_field": 0.0,
+    "outside_isebok_share_of_skill_mentions": 0.6188925081433225,
+    "mean_skills_per_posting": 10.233333333333333,
+    "top_knowledge_areas": [
+      [
+        "Outside ISEBoK",
+        0.92
+      ],
+      [
+        "Engineering Management",
+        0.507
+      ],
+      [
+        "Information Engineering",
+        0.413
+      ],
+      [
+        "Operations Engineering & Management",
+        0.4
+      ],
+      [
+        "Safety",
+        0.307
+      ]
+    ],
+    "top_tools": [
+      [
+        "(other)",
+        0.6
+      ],
+      [
+        "Epic (any module)",
+        0.087
+      ],
+      [
+        "Word",
+        0.08
+      ],
+      [
+        "Microsoft Office (suite)",
+        0.073
+      ],
+      [
+        "Workday",
+        0.06
+      ],
+      [
+        "Excel",
+        0.04
+      ]
+    ],
+    "top_methods": [
+      [
+        "(other)",
+        0.353
+      ],
+      [
+        "Process / continuous / performance improvement",
+        0.1
+      ],
+      [
+        "Quality assurance / auditing",
+        0.073
+      ],
+      [
+        "Statistical analysis / SPC",
+        0.027
+      ],
+      [
+        "Forecasting / predictive modeling",
+        0.013
+      ],
+      [
+        "Data analysis / visualization",
+        0.013
+      ]
+    ]
+  }
+}

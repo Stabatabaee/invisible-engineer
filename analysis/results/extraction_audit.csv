@@ -1,0 +1,85 @@
+hospital,adapter,enumerated,site_total,completeness
+AdventHealth,cws_mcloud,4886,4811.0,1.0155892745790895
+Advocate Health,cws_mcloud,4966,4968.0,0.999597423510467
+Albany Med Health System,workday,4,4.0,1.0
+Allina Health,workday,667,681.0,0.9794419970631424
+Ascension,phenom,3552,3545.0,1.0019746121297601
+Banner Health,workday,1321,1315.0,1.0045627376425856
+Baptist Health South Florida,navigator,3,,
+Baylor Scott & White Health,phenom,2229,2229.0,1.0
+Beth Israel Lahey Health,navigator,20,,
+Boston Children's Hospital,cws_mcloud,267,262.0,1.0190839694656488
+Brown University Health,workday,1531,1519.0,1.0078999341672152
+Catholic Health (Long Island),navigator,1055,,
+Children's Hospital Colorado,navigator,315,,
+Children’s Hospital of Philadelphia,phenom,237,236.0,1.0042372881355932
+ChristianaCare,navigator,12,,
+Cincinnati Children's,workday,513,512.0,1.001953125
+Cleveland Clinic,cws_mcloud,2534,2477.0,1.0230117077109406
+CommonSpirit Health,navigator,5,,
+Corewell Health,workday,2062,2052.0,1.0048732943469785
+Duke Health,phenom,950,949.0,1.0010537407797682
+Emory Healthcare,workday,85,86.0,0.9883720930232558
+Englewood Hospital,sitemap,291,,
+Fairview Health Services,navigator,10,,
+Froedtert ThedaCare Health,phenom,529,529.0,1.0
+Geisinger,workday,1375,1389.0,0.9899208063354932
+Hackensack Meridian Health,sitemap,1694,,
+Hartford HealthCare,phenom,2265,1446.0,1.566390041493776
+Henry Ford Health,navigator,300,,
+Houston Methodist,navigator,20,,
+Intermountain Health,workday,1422,1369.0,1.0387143900657414
+Jefferson Health,workday,1420,1405.0,1.01067615658363
+Johns Hopkins Medicine,navigator,993,,
+Lurie Children's,phenom,163,164.0,0.9939024390243902
+Main Line Health,navigator,180,,
+Mass General Brigham,workday,2452,2449.0,1.0012249897917518
+Mayo Clinic,navigator,4,,
+MedStar Health,navigator,1267,,
+Memorial Hermann,navigator,3,,
+Memorial Sloan Kettering,sitemap,106,,
+Mercy,navigator,2200,,
+Montefiore Medical Center,workday,459,459.0,1.0
+Mount Sinai Health System,navigator,760,,
+NYU Langone Health,navigator,1346,,
+Nationwide Children's Hospital,workday,561,561.0,1.0
+Nebraska Medicine,workday,242,241.0,1.004149377593361
+New York-Presbyterian,phenom,301,253.0,1.1897233201581028
+Northwell Health,cws_mcloud,1398,1331.0,1.0503380916604057
+Novant Health,navigator,573,,
+Ochsner Health,navigator,15,,
+Ohio State Wexner Medical Center,workday,1016,1020.0,0.996078431372549
+Orlando Health,navigator,3,,
+Piedmont,navigator,25,,
+Prisma Health,navigator,1745,,
+Providence,navigator,3061,,
+Sanford Health,navigator,390,,
+Scripps Health,cws_mcloud,303,294.0,1.030612244897959
+Seattle Children's,phenom,243,241.0,1.008298755186722
+Sentara Health,cws_mcloud,1819,2218.0,0.8201082055906221
+Sharp HealthCare,workday,315,310.0,1.0161290322580645
+St. Joseph’s Wayne Hospital,sitemap,400,,
+St. Luke's University Health Network,workday,960,955.0,1.0052356020942408
+Stanford Health Care,phenom,348,346.0,1.0057803468208093
+Stony Brook Medicine,navigator,218,,
+Sutter Health,phenom,1260,1237.0,1.0185933710590138
+Tampa General Hospital,navigator,25,,
+Trinity Health,phenom,6622,6612.0,1.0015124016938899
+UAB Medicine,phenom,853,845.0,1.0094674556213017
+UC San Diego Health,navigator,280,,
+UCLA Health,cws_mcloud,724,719.0,1.0069541029207232
+UCSF Health,navigator,21,,
+UHS (United Health Services),workday,406,405.0,1.002469135802469
+UPMC,cws_mcloud,2731,2722.0,1.00330639235856
+UT Southwestern Medical Center,cws_mcloud,899,896.0,1.0033482142857142
+UVA Health,navigator,3,,
+University Hospitals,cws_mcloud,1241,1232.0,1.0073051948051948
+University of Maryland Medical System,phenom,1525,1520.0,1.0032894736842106
+University of Rochester Medical Center,workday,1395,1393.0,1.0014357501794688
+University of Utah Health,navigator,586,,
+VCU Health,phenom,411,407.0,1.00982800982801
+Valley Health System,cws_mcloud,269,269.0,1.0
+Vanderbilt University Medical Center,workday,834,865.0,0.9641618497109826
+Virtua Health,workday,764,755.0,1.0119205298013245
+WMCHealth,navigator,6,,
+Yale New Haven Health,navigator,13,,

@@ -1,0 +1,109 @@
+hospital,homepage,region,type,http,final_url
+Mayo Clinic,https://www.mayoclinic.org,Midwest,academic,200,https://www.mayoclinic.org/
+Cleveland Clinic,https://my.clevelandclinic.org,Midwest,academic,200,https://my.clevelandclinic.org/
+Johns Hopkins Medicine,https://www.hopkinsmedicine.org,South,academic,403,https://www.hopkinsmedicine.org/
+Mass General Brigham,https://www.massgeneralbrigham.org,Northeast,academic,200,https://www.massgeneralbrigham.org/
+UCLA Health,https://www.uclahealth.org,West,academic,200,https://www.uclahealth.org/
+Cedars-Sinai,https://www.cedars-sinai.org,West,academic,200,https://www.cedars-sinai.org/home.html
+Stanford Health Care,https://stanfordhealthcare.org,West,academic,200,https://stanfordhealthcare.org/
+UCSF Health,https://www.ucsfhealth.org,West,academic,200,https://www.ucsfhealth.org/
+Penn Medicine,https://www.pennmedicine.org,Northeast,academic,200,https://www.pennmedicine.org/
+Mount Sinai Health System,https://www.mountsinai.org,Northeast,academic,200,https://www.mountsinai.org/
+Northwestern Medicine,https://www.nm.org,Midwest,academic,200,https://www.nm.org/
+Michigan Medicine,https://www.uofmhealth.org,Midwest,academic,403,https://www.uofmhealth.org/
+Houston Methodist,https://www.houstonmethodist.org,South,academic,200,https://www.houstonmethodist.org/
+Rush University System for Health,https://www.rush.edu,Midwest,academic,200,https://www.rush.edu/
+BJC HealthCare,https://www.bjc.org,Midwest,academic,200,https://www.bjc.org/
+Vanderbilt University Medical Center,https://www.vumc.org,South,academic,200,https://www.vumc.org/main/home
+Duke Health,https://www.dukehealth.org,South,academic,200,https://www.dukehealth.org/
+UPMC,https://www.upmc.com,Northeast,academic,200,https://www.upmc.com/
+Yale New Haven Health,https://www.ynhhs.org,Northeast,academic,403,https://www.ynhhs.org/
+Kaiser Permanente,https://healthy.kaiserpermanente.org,West,system,200,https://healthy.kaiserpermanente.org/front-door
+HCA Healthcare,https://hcahealthcare.com,South,system,200,https://www.hcahealthcare.com/
+CommonSpirit Health,https://www.commonspirit.org,West,system,200,https://www.commonspirit.org/
+Ascension,https://healthcare.ascension.org,Midwest,system,200,https://healthcare.ascension.org/
+Trinity Health,https://www.trinity-health.org,Midwest,system,200,https://www.trinity-health.org/
+Providence,https://www.providence.org,West,system,200,https://www.providence.org/
+Advocate Health,https://www.advocatehealth.org,South,system,200,https://www.advocatehealth.org/
+AdventHealth,https://www.adventhealth.com,South,system,200,https://www.adventhealth.com/
+Intermountain Health,https://intermountainhealthcare.org,West,system,200,https://intermountainhealthcare.org/
+Banner Health,https://www.bannerhealth.com,West,system,200,https://www.bannerhealth.com/
+Sutter Health,https://www.sutterhealth.org,West,system,200,https://www.sutterhealth.org/
+Baylor Scott & White Health,https://www.bswhealth.com,South,system,200,https://www.bswhealth.com/
+Novant Health,https://www.novanthealth.org,South,system,200,https://www.novanthealth.org/
+Ochsner Health,https://www.ochsner.org,South,system,200,https://www.ochsner.org/
+Corewell Health,https://corewellhealth.org,Midwest,system,200,https://corewellhealth.org/
+Henry Ford Health,https://www.henryford.com,Midwest,system,200,https://www.henryford.com/
+Sanford Health,https://www.sanfordhealth.org,Midwest,system,200,https://www.sanfordhealth.org/
+Allina Health,https://www.allinahealth.org,Midwest,system,200,https://www.allinahealth.org/
+Fairview Health Services,https://www.fairview.org,Midwest,system,200,https://www.fairview.org/
+Geisinger,https://www.geisinger.org,Northeast,system,200,https://www.geisinger.org/
+Jefferson Health,https://www.jeffersonhealth.org,Northeast,academic,200,https://www.jeffersonhealth.org/home
+ChristianaCare,https://christianacare.org,Northeast,system,200,https://christianacare.org/us/en
+RWJBarnabas Health,https://www.rwjbh.org,Northeast,system,403,https://www.rwjbh.org/
+Atlantic Health System,https://www.atlantichealth.org,Northeast,system,200,https://www.atlantichealth.org/home
+Virtua Health,https://www.virtua.org,Northeast,system,200,https://www.virtua.org/
+NYC Health + Hospitals,https://www.nychealthandhospitals.org,Northeast,public,200,https://www.nychealthandhospitals.org/
+University of Rochester Medical Center,https://www.urmc.rochester.edu,Northeast,academic,200,https://www.urmc.rochester.edu/
+Albany Med Health System,https://www.albanymed.org,Northeast,academic,200,https://www.albanymed.org/
+UHS (United Health Services),https://www.nyuhs.org,Northeast,community,200,https://www.nyuhs.org/
+Guthrie,https://www.guthrie.org,Northeast,community,200,https://www.guthrie.org/
+Brown University Health,https://www.brownhealth.org,Northeast,academic,200,https://www.brownhealth.org/
+Hartford HealthCare,https://hartfordhealthcare.org,Northeast,system,200,https://hartfordhealthcare.org/
+Beth Israel Lahey Health,https://www.bilh.org,Northeast,system,200,https://bilh.org/
+Boston Children's Hospital,https://www.childrenshospital.org,Northeast,pediatric,200,https://www.childrenshospital.org/
+Dartmouth Health,https://www.dartmouth-health.org,Northeast,academic,200,https://www.dartmouth-health.org/
+MaineHealth,https://www.mainehealth.org,Northeast,system,200,https://www.mainehealth.org/
+Inova Health,https://www.inova.org,South,system,200,https://www.inova.org/
+Sentara Health,https://www.sentara.com,South,system,200,https://www.sentara.com/en/
+VCU Health,https://www.vcuhealth.org,South,academic,200,https://www.vcuhealth.org/
+UVA Health,https://uvahealth.com,South,academic,200,https://www.uvahealth.com/
+MedStar Health,https://www.medstarhealth.org,South,system,200,https://www.medstarhealth.org/
+University of Maryland Medical System,https://www.umms.org,South,academic,200,https://www.umms.org/
+WakeMed,https://www.wakemed.org,South,community,200,https://www.wakemed.org/
+UNC Health,https://www.unchealth.org,South,academic,200,https://www.unchealth.org/home
+Prisma Health,https://www.prismahealth.org,South,system,200,https://prismahealth.org/
+MUSC Health,https://muschealth.org,South,academic,200,https://muschealth.org/
+Emory Healthcare,https://www.emoryhealthcare.org,South,academic,200,https://www.emoryhealthcare.org/
+Piedmont,https://www.piedmont.org,South,system,200,https://www.piedmont.org/
+Orlando Health,https://www.orlandohealth.com,South,system,429,https://www.orlandohealth.com/
+Baptist Health South Florida,https://baptisthealth.net,South,system,200,https://baptisthealth.net/
+Tampa General Hospital,https://www.tgh.org,South,academic,ConnectionError,
+UAB Medicine,https://www.uabmedicine.org,South,academic,200,https://www.uabmedicine.org/
+Ohio State Wexner Medical Center,https://wexnermedical.osu.edu,Midwest,academic,200,https://wexnermedical.osu.edu/
+OhioHealth,https://www.ohiohealth.com,Midwest,system,200,https://www.ohiohealth.com/
+Cincinnati Children's,https://www.cincinnatichildrens.org,Midwest,pediatric,200,https://www.cincinnatichildrens.org/
+Nationwide Children's Hospital,https://www.nationwidechildrens.org,Midwest,pediatric,200,https://www.nationwidechildrens.org/
+University Hospitals,https://www.uhhospitals.org,Midwest,academic,200,https://www.uhhospitals.org/
+IU Health,https://iuhealth.org,Midwest,academic,200,https://iuhealth.org/
+Froedtert ThedaCare Health,https://www.froedtert.com,Midwest,academic,200,https://www.froedtert.com/
+UW Health,https://www.uwhealth.org,Midwest,academic,200,https://www.uwhealth.org/
+University of Iowa Health Care,https://uihc.org,Midwest,academic,200,https://uihc.org/
+Nebraska Medicine,https://www.nebraskamed.com,Midwest,academic,200,https://www.nebraskamed.com/
+The University of Kansas Health System,https://www.kansashealthsystem.com,Midwest,academic,200,https://www.kansashealthsystem.com/
+Mercy,https://www.mercy.net,Midwest,system,200,https://www.mercy.net/
+SSM Health,https://www.ssmhealth.com,Midwest,system,200,https://www.ssmhealth.com/
+UT Southwestern Medical Center,https://utswmed.org,South,academic,200,https://utswmed.org/
+MD Anderson Cancer Center,https://www.mdanderson.org,South,academic,200,https://www.mdanderson.org/
+Texas Children's Hospital,https://www.texaschildrens.org,South,pediatric,200,https://www.texaschildrens.org/
+Memorial Hermann,https://memorialhermann.org,South,system,200,https://memorialhermann.org/
+Children's Hospital Colorado,https://www.childrenscolorado.org,West,pediatric,200,https://www.childrenscolorado.org/
+UCHealth,https://www.uchealth.org,West,academic,200,https://www.uchealth.org/
+University of Utah Health,https://healthcare.utah.edu,West,academic,200,https://healthcare.utah.edu/
+Seattle Children's,https://www.seattlechildrens.org,West,pediatric,200,https://www.seattlechildrens.org/
+UW Medicine,https://www.uwmedicine.org,West,academic,200,https://www.uwmedicine.org/
+OHSU,https://www.ohsu.edu,West,academic,200,https://www.ohsu.edu/
+UC San Diego Health,https://health.ucsd.edu,West,academic,200,https://health.ucsd.edu/
+Sharp HealthCare,https://www.sharp.com,West,system,200,https://www.sharp.com/
+Scripps Health,https://www.scripps.org,West,system,200,https://www.scripps.org/
+Children's Hospital Los Angeles,https://www.chla.org,West,pediatric,403,https://www.chla.org/
+Lurie Children's,https://www.luriechildrens.org,Midwest,pediatric,200,https://www.luriechildrens.org/
+Nemours Children's Health,https://www.nemours.org,Northeast,pediatric,200,https://www.nemours.org/
+Hospital for Special Surgery,https://www.hss.edu,Northeast,specialty,200,https://www.hss.edu/
+Stony Brook Medicine,https://www.stonybrookmedicine.edu,Northeast,academic,200,https://www.stonybrookmedicine.edu/
+Catholic Health (Long Island),https://www.chsli.org,Northeast,system,200,https://www.catholichealthli.org/
+WMCHealth,https://www.wmchealth.org,Northeast,system,200,https://www.wmchealth.org/
+St. Luke's University Health Network,https://www.slhn.org,Northeast,system,200,https://www.slhn.org/
+Penn State Health,https://www.pennstatehealth.org,Northeast,academic,200,https://www.pennstatehealth.org/
+Allegheny Health Network,https://www.ahn.org,Northeast,system,200,https://www.ahn.org/
+Main Line Health,https://www.mainlinehealth.org,Northeast,system,200,https://www.mainlinehealth.org/

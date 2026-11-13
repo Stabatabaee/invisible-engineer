@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ISE-HealthJobs-Research crawler</title>
+<style>
+  body { font: 16px/1.6 system-ui, sans-serif; max-width: 42rem; margin: 3rem auto; padding: 0 1.25rem; color: #1d2433; background: #fff; }
+  h1 { font-size: 1.6rem; margin-bottom: .25rem; }
+  .sub { color: #5b6475; margin-top: 0; }
+  h2 { font-size: 1.1rem; margin-top: 2rem; }
+  code { background: #f2f4f7; padding: .1rem .3rem; border-radius: 4px; }
+  li { margin: .3rem 0; }
+</style>
+</head>
+<body>
+<h1>ISE-HealthJobs-Research crawler</h1>
+<p class="sub">An academic study of industrial and systems engineering roles in U.S. health systems</p>
+
+<h2>What it does</h2>
+<p>Once a month, this crawler reads <strong>public job postings</strong> on hospital and health-system career sites. A research team uses them to measure where health systems hire industrial and systems engineering expertise.</p>
+
+<h2>How it behaves</h2>
+<ul>
+  <li>It identifies itself with the user agent <code>ISE-HealthJobs-Research/0.1</code>.</li>
+  <li>It obeys <code>robots.txt</code>, conservatively: a disallowed <code>/path/</code> also excludes <code>/path</code>.</li>
+  <li>It sends at most one request every 2 seconds per site, or slower if your <code>Crawl-delay</code> asks for it.</li>
+  <li>It never logs in, submits applications, or bypasses bot protection or CAPTCHAs.</li>
+  <li>It collects only posting text (title, location, description). It collects no personal data.</li>
+</ul>
+
+<h2>Opting out</h2>
+<p>Add a <code>robots.txt</code> rule for <code>ISE-HealthJobs-Research</code>, or contact us below, and your site will be excluded from the next run.</p>
+
+<h2>Contact</h2>
+<p><!-- AUTHOR: add a contact (e.g., a lab or department address) before publishing this page. --></p>
+</body>
+</html>

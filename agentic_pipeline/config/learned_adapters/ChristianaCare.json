@@ -1,0 +1,8 @@
+{
+  "start_url": "https://careers.christianacare.org/job-search/",
+  "job_link_signature": "div.col-span-12>div.false>div>a.group",
+  "next_control": null,
+  "model": "qwen3.6:35b-a3b",
+  "learned_at": "2026-10-02",
+  "learned_from": "https://christianacare.org"
+}

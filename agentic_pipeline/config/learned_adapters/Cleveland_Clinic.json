@@ -1,0 +1,13 @@
+{
+  "start_url": "https://jobs.clevelandclinic.org/job-search-results/",
+  "job_link_signature": "div.job-innerwrap>div.flex_column>div.jobTitle>a",
+  "next_control": {
+    "text": ">",
+    "sig": "nav>ul.pagination-ul>li.pagination-li>a.button",
+    "aria": "Go to the next page of results."
+  },
+  "model": "qwen3.6:35b-a3b",
+  "page_param": "pg",
+  "learned_at": "2026-10-02",
+  "learned_from": "https://my.clevelandclinic.org"
+}

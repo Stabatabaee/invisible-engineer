@@ -1,0 +1,8 @@
+{
+  "start_url": "https://careers.ucsf.edu/",
+  "job_link_signature": "div.article__header>div.article__header__text>h3.article__header__text__title>a.link",
+  "next_control": null,
+  "model": "qwen3.6:35b-a3b",
+  "learned_at": "2026-10-02",
+  "learned_from": "https://www.ucsfhealth.org"
+}

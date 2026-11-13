@@ -1,0 +1,13 @@
+{
+  "start_url": "https://careers.henryford.com/jobs",
+  "job_link_signature": "div.attrax-list-widget__list>div.attrax-vacancy-tile>h3.attrax-vacancy-tile__heading-container>a.attrax-vacancy-tile__title",
+  "next_control": {
+    "text": "Next pagination page",
+    "sig": "div.attrax-pagination__pagination>ul>li.attrax-pagination__next>a",
+    "aria": "Next pagination page"
+  },
+  "model": "qwen3.6:35b-a3b",
+  "page_param": "page",
+  "learned_at": "2026-10-02",
+  "learned_from": "https://www.henryford.com"
+}

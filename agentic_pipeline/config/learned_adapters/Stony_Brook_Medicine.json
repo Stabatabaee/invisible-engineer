@@ -1,0 +1,12 @@
+{
+  "start_url": "https://stonybrooku.taleo.net/careersection/11external/jobsearch.ftl?lang=en&radiusType=K&; ",
+  "job_link_signature": "div.multiline-data-container>div>span>a",
+  "next_control": {
+    "text": "Next",
+    "sig": "div.pagerpanel>span.pagersectionpanel>span.pagerlink>a",
+    "aria": ""
+  },
+  "model": "qwen3.6:35b-a3b",
+  "learned_at": "2026-10-02",
+  "learned_from": "https://www.stonybrookmedicine.edu"
+}

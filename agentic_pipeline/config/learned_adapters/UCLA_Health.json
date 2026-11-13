@@ -1,0 +1,12 @@
+{
+  "start_url": "https://www.uclahealthcareers.org/job-search-results/",
+  "job_link_signature": "div.job-innerwrap>div.flex_column>div.jobTitle>a",
+  "next_control": {
+    "text": "Next",
+    "sig": "div.fusion-builder-row>div.fusion-layout-column>div.fusion-column-wrapper>button.slick-next",
+    "aria": "Next"
+  },
+  "model": "qwen3.6:35b-a3b",
+  "learned_at": "2026-10-02",
+  "learned_from": "https://www.uclahealth.org"
+}

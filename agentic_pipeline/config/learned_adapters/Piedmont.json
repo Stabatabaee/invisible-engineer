@@ -1,0 +1,12 @@
+{
+  "start_url": "https://piedmontcareers.org/search",
+  "job_link_signature": "div.title>h3>strong>a.ga_results_joburl_text",
+  "next_control": {
+    "text": "LOAD MORE JOBS",
+    "sig": "div.search-main__col>div.call-to-action>p>button.button",
+    "aria": "Load More Jobs"
+  },
+  "model": "qwen3.6:35b-a3b",
+  "learned_at": "2026-10-02",
+  "learned_from": "https://www.piedmont.org"
+}

@@ -1,0 +1,12 @@
+{
+  "start_url": "https://wmchealthjobs.org/",
+  "job_link_signature": "div.slide-element>div.element-container>div.content>a.btn",
+  "next_control": {
+    "text": "Next",
+    "sig": "section.hero-wrapper>div.hero-slides-container>div.home-slides>button.slick-next",
+    "aria": "Next"
+  },
+  "model": "qwen3.6:35b-a3b",
+  "learned_at": "2026-10-02",
+  "learned_from": "https://www.wmchealth.org"
+}

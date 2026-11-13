@@ -1,0 +1,12 @@
+{
+  "start_url": "https://careers.commonspirit.org",
+  "job_link_signature": "div.search-results-list__item-inner-wrapper>div.search-results-list__content>h2.search-results-list__job-title>a.search-results-list__job-link",
+  "next_control": {
+    "text": "View More Jobs",
+    "sig": "section.search-results>section.search-results-list>div.pagination-more>button.pagination-view-more",
+    "aria": ""
+  },
+  "model": "qwen3.6:35b-a3b",
+  "learned_at": "2026-10-02",
+  "learned_from": "https://careers.commonspirit.org"
+}

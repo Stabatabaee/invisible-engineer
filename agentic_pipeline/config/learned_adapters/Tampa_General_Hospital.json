@@ -1,0 +1,12 @@
+{
+  "start_url": "https://tgh.taleo.net/careersection/ex/jobsearch.ftl?lang=en&keyword=",
+  "job_link_signature": "div.relative>div.absolute>span>a",
+  "next_control": {
+    "text": "Show more...",
+    "sig": "div.filter-group>div.filter-group-content>div.filter-link>a.filter-link-anchor",
+    "aria": ""
+  },
+  "model": "qwen3.6:35b-a3b",
+  "learned_at": "2026-10-03",
+  "learned_from": "https://www.tgh.org"
+}

@@ -1,0 +1,12 @@
+{
+  "start_url": "https://www.hhccareers.org/us/en/search-results",
+  "job_link_signature": "div>div>h3>a.phw-td-none",
+  "next_control": {
+    "text": "Next",
+    "sig": "div>ul.phw-d-flex>li>a.phw-g-next-previous-button",
+    "aria": "Next"
+  },
+  "model": "qwen3.6:35b-a3b",
+  "learned_at": "2026-10-02",
+  "learned_from": "https://hartfordhealthcare.org"
+}

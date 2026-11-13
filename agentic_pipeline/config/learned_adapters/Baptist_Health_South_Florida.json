@@ -1,0 +1,8 @@
+{
+  "start_url": "https://careers.baptisthealth.net/us/en",
+  "job_link_signature": "div.jw-job-info>div>h3>a.phw-td-none",
+  "next_control": null,
+  "model": "qwen3.6:35b-a3b",
+  "learned_at": "2026-10-02",
+  "learned_from": "https://baptisthealth.net"
+}

@@ -1,0 +1,12 @@
+{
+  "start_url": "https://careers.orlandohealth.com",
+  "job_link_signature": "section.a4>div.jibe-container>div.a4__jobs>a",
+  "next_control": {
+    "text": "Next",
+    "sig": "div.f1-container>div.f1-container__row>div.f1-container__carousel>button.flickity-button",
+    "aria": "Next"
+  },
+  "model": "qwen3.6:35b-a3b",
+  "learned_at": "2026-10-02",
+  "learned_from": "https://careers.orlandohealth.com"
+}

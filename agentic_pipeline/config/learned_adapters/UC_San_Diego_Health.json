@@ -1,0 +1,13 @@
+{
+  "start_url": "https://employment.ucsd.edu/jobs",
+  "job_link_signature": "li.results-list__item>div.results-list__item-header>h3.results-list__item-title>a.results-list__item-title--link",
+  "next_control": {
+    "text": "Next Page",
+    "sig": "nav.page-links>ul.pagination__list>li>a.page-link",
+    "aria": "Next Page"
+  },
+  "model": "qwen3.6:35b-a3b",
+  "page_param": "page_number",
+  "learned_at": "2026-10-02",
+  "learned_from": "https://health.ucsd.edu"
+}

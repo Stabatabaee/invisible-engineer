@@ -1,0 +1,12 @@
+{
+  "start_url": "https://vumc.wd1.myworkdayjobs.com/vumccareers",
+  "job_link_signature": "div.css-b3pn3b>div.css-b3pn3b>h3>a.css-19uc56f",
+  "next_control": {
+    "text": "next",
+    "sig": "div.css-3z7fsk>nav.css-qnaoii>div.css-19yi5fs>button.css-lpoulb",
+    "aria": "next"
+  },
+  "model": "qwen3.6:35b-a3b",
+  "learned_at": "2026-10-02",
+  "learned_from": "https://www.vumc.org"
+}

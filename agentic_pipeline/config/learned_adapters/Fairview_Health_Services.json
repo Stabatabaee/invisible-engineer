@@ -1,0 +1,13 @@
+{
+  "start_url": "https://careers.fairview.org/jobs?page=1&tags2=Range",
+  "job_link_signature": "span.mat-content>mat-panel-title.mat-expansion-panel-header-title>p.job-title>a.job-title-link",
+  "next_control": {
+    "text": "Next Page of Job Search Results",
+    "sig": "div.mat-paginator-outer-container>div.mat-paginator-container>div.mat-paginator-range-actions>button.mat-focus-indicator",
+    "aria": "Next Page of Job Search Results"
+  },
+  "model": "qwen3.6:35b-a3b",
+  "page_param": "page",
+  "learned_at": "2026-10-02",
+  "learned_from": "https://www.fairview.org"
+}

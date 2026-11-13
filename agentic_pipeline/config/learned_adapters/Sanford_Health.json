@@ -1,0 +1,13 @@
+{
+  "start_url": "https://sanfordcareers.com/job-functions/physicians/jobs/",
+  "job_link_signature": "li.job-item>section>div.flex-row>a.block",
+  "next_control": {
+    "text": "next page",
+    "sig": "main.job-listings>div>div.flex-row>button.pag-next",
+    "aria": ""
+  },
+  "model": "qwen3.6:35b-a3b",
+  "page_param": "page",
+  "learned_at": "2026-10-02",
+  "learned_from": "https://www.sanfordhealth.org"
+}

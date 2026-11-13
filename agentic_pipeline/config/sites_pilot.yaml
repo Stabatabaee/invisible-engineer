@@ -1,0 +1,81 @@
+# Pilot sites = the 13 health systems in the production tracker.
+# listing_url: search page with no keyword, i.e. ALL postings (the agentic
+# system classifies everything instead of pre-filtering by keyword).
+# ats: applicant tracking system, confirmed by probe_sites.py (2026-10-02).
+# adapter: deterministic tier-1 adapter; sites without one go to the agentic Navigator.
+sites:
+  - hospital: Children’s Hospital of Philadelphia
+    homepage: https://www.chop.edu
+    listing_url: https://careers.chop.edu/us/en/search-results
+    ats: phenom
+    adapter: phenom
+  - hospital: Northwell Health
+    homepage: https://www.northwell.edu
+    listing_url: https://jobs.northwell.edu/job-search-results/
+    ats: wordpress_jobsearch
+    adapter: cws_mcloud
+  - hospital: New York-Presbyterian
+    homepage: https://www.nyp.org
+    listing_url: https://careers.nyp.org/us/en/search-results
+    ats: phenom
+    adapter: phenom
+  - hospital: Memorial Sloan Kettering
+    homepage: https://www.mskcc.org
+    listing_url: https://careers.mskcc.org/search-jobs/
+    ats: custom_umbraco
+    adapter: sitemap
+    adapter_args: {sitemap_url: 'https://careers.mskcc.org/sitemap.xml', job_pattern: '/vacancies/\d+'}
+  - hospital: NYU Langone Health
+    homepage: https://nyulangone.org
+    listing_url: https://jobs.nyulangone.org/job-search-results/
+    ats: wordpress_jobsearch
+    note: results rendered server-side (no API call observed) -> agentic Navigator
+  - hospital: Montefiore Medical Center
+    homepage: https://www.montefiore.org
+    listing_url: https://montefiore.wd12.myworkdayjobs.com/en-US/MMC
+    ats: workday
+    adapter: workday
+  - hospital: Hackensack Meridian Health
+    homepage: https://www.hackensackmeridianhealth.org
+    listing_url: https://jobs.hackensackmeridianhealth.org/job-search-results/
+    ats: talentbrew
+    adapter: sitemap
+    adapter_args: {sitemap_url: 'https://jobs.hackensackmeridianhealth.org/sitemap.xml', job_pattern: '/job/[^/]+/[^/]+/\d+/\d+'}
+    note: baseline URL (/job-search-results/) now an error page; /search-jobs/ pagination disallowed by robots.txt; sitemap job pages allowed
+  - hospital: Holy Name
+    homepage: https://www.holyname.org
+    listing_url: https://www.holyname.org/careers/search.aspx
+    ats: custom
+    adapter: excluded
+    note: old URL 404; new careers.holyname.org is behind a Cloudflare bot challenge (403 even for robots.txt); not circumvented
+  - hospital: New Bridge Medical Center
+    homepage: https://www.newbridgehealth.org
+    listing_url: https://recruiting.ultipro.com/BER1003BRMC/JobBoard/7362b0d4-9214-406f-86b5-85f44c6f1238/
+    ats: ukg_ultipro
+    adapter: excluded
+    note: robots.txt on recruiting.ultipro.com disallows all paths; excluded on compliance grounds
+  - hospital: Valley Health System
+    homepage: https://www.valleyhealth.com
+    listing_url: https://www.valleyhealthcareers.com/job-search-results/
+    ats: wordpress_jobsearch
+    adapter: cws_mcloud
+  - hospital: St. Joseph’s Wayne Hospital
+    homepage: https://www.stjosephshealth.org
+    listing_url: https://jobs.stjosephshealth.org/
+    ats: talentbrew
+    adapter: sitemap
+    adapter_args: {sitemap_url: 'https://jobs.stjosephshealth.org/sitemap.xml', job_pattern: '/job/[^/]+/[^/]+/\d+/\d+'}
+    note: old iCIMS board (careers-stjosephshealth.icims.com) returns "Site Not Found"; the baseline has queried a dead board since April. New site discovered by the Navigator from the homepage (2026-10-02); /search-jobs/ disallowed by robots.txt, so sitemap job pages are used.
+  - hospital: Englewood Hospital
+    homepage: https://www.englewoodhealth.org
+    listing_url: https://careers.englewoodhealth.org/search/
+    ats: successfactors
+    adapter: sitemap
+    adapter_args: {sitemap_url: 'https://careers.englewoodhealth.org/sitemap.xml', job_pattern: '/job/'}
+    note: site JSON feed (/services/) is disallowed by robots.txt; job pages are allowed
+  - hospital: St. Mary’s Hospital for Children
+    homepage: https://www.stmaryskids.org
+    listing_url: https://www.stmaryskids.org/careers/
+    ats: ukg_kronos
+    adapter: excluded
+    note: careers page links to UKG/Kronos board, which robots.txt disallows (found by Navigator 2026-10-02)

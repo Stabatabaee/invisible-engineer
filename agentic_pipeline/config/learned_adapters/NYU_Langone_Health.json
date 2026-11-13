@@ -1,0 +1,12 @@
+{
+  "start_url": "https://jobs.nyulangone.org/job-search-results/",
+  "job_link_signature": "div.job-innerwrap>div.flex_column>div.jobTitle>a",
+  "next_control": {
+    "text": ">",
+    "sig": "nav>ul.pagination-ul>li.pagination-li>a.button",
+    "aria": "Go to the next page of results."
+  },
+  "model": "qwen3.6:35b-a3b",
+  "learned_at": "2026-10-02",
+  "page_param": "pg"
+}

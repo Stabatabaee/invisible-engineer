@@ -1,0 +1,28 @@
+item,share_postings,n_postings
+(other),0.6,90
+Epic (any module),0.08666666666666667,13
+Word,0.08,12
+Microsoft Office (suite),0.07333333333333333,11
+Workday,0.06,9
+Excel,0.04,6
+PowerPoint,0.02,3
+Google Workspace,0.013333333333333334,2
+Access,0.006666666666666667,1
+SQL,0.006666666666666667,1
+Python,0.006666666666666667,1
+Cerner / Oracle Health,0.006666666666666667,1
+Visio,0.0,0
+Power BI,0.0,0
+Tableau,0.0,0
+R,0.0,0
+PeopleSoft,0.0,0
+SPSS,0.0,0
+SAS,0.0,0
+Qlik,0.0,0
+ServiceNow,0.0,0
+Lawson / Infor,0.0,0
+Alteryx,0.0,0
+MS Project,0.0,0
+Smartsheet,0.0,0
+Simulation software,0.0,0
+"Statistical software (Minitab, JMP)",0.0,0

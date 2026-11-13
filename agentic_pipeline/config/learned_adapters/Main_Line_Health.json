@@ -1,0 +1,13 @@
+{
+  "start_url": "https://careers.mainlinehealth.org/job-search/",
+  "job_link_signature": "div.lg:col-span-5>div.flex>div>a",
+  "next_control": {
+    "text": "Go to next page",
+    "sig": "div.xl:container>ul.flex>li.mx-1>a.block",
+    "aria": "Go to next page"
+  },
+  "model": "qwen3.6:35b-a3b",
+  "page_param": "page",
+  "learned_at": "2026-10-02",
+  "learned_from": "https://careers.mainlinehealth.org"
+}

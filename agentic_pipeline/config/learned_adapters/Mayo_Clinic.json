@@ -1,0 +1,12 @@
+{
+  "start_url": "https://jobs.mayoclinic.org",
+  "job_link_signature": "section.job-list>ul>li>a",
+  "next_control": {
+    "text": "Next",
+    "sig": "div.banner__content>div>div.slider-controls>button.slick-next",
+    "aria": ""
+  },
+  "model": "qwen3.6:35b-a3b",
+  "learned_at": "2026-10-02",
+  "learned_from": "https://jobs.mayoclinic.org"
+}

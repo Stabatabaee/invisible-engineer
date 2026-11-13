@@ -1,0 +1,12 @@
+{
+  "start_url": "https://jobs.bswhealth.com/us/en/search-results",
+  "job_link_signature": "div.au-target>div.information>span.au-target>a.au-target",
+  "next_control": {
+    "text": "Next",
+    "sig": "div.pagination-block>ul.pagination>li.au-target>a.next-btn",
+    "aria": "View next page"
+  },
+  "model": "qwen3.6:35b-a3b",
+  "learned_at": "2026-10-02",
+  "learned_from": "https://www.bswhealth.com"
+}

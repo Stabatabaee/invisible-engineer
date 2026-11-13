@@ -1,0 +1,12 @@
+{
+  "start_url": "https://www.ochsner.org/careers/search-jobs",
+  "job_link_signature": "section>ul>li>a",
+  "next_control": {
+    "text": "Next Page",
+    "sig": "section>nav.pagination>div.pagination-paging>a.next",
+    "aria": ""
+  },
+  "model": "qwen3.6:35b-a3b",
+  "learned_at": "2026-10-02",
+  "learned_from": "https://www.ochsner.org"
+}

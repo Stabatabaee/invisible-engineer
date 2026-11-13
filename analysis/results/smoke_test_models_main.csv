@@ -1,0 +1,79 @@
+model,think,case,title,expected,predicted,role_category,ie_explicit,valid_json,seconds,completion_tokens,first_call_incl_load
+gemma4:12b,False,0,Performance Improvement Specialist,relevant,relevant,process_performance_quality_improvement,False,True,69.43,87,True
+gemma4:12b,False,1,"Coordinator, Perioperative Services",relevant,relevant,operations_capacity_analytics,True,True,2.07,81,False
+gemma4:12b,False,2,Data Governance Analyst,relevant,relevant,data_analytics_bi_decision_support,False,True,2.23,88,False
+gemma4:12b,False,3,Registered Nurse - Med/Surg,not_relevant,not_relevant,not_ise,False,True,1.76,74,False
+gemma4:12b,False,4,Phlebotomy Technician,not_relevant,not_relevant,not_ise,False,True,1.97,83,False
+gemma4:12b,False,5,Senior Software Engineer,not_relevant,not_relevant,not_ise,False,True,2.21,88,False
+gemma4:31b,False,0,Performance Improvement Specialist,relevant,relevant,process_performance_quality_improvement,False,True,18.42,73,True
+gemma4:31b,False,1,"Coordinator, Perioperative Services",relevant,relevant,operations_capacity_analytics,True,True,3.24,73,False
+gemma4:31b,False,2,Data Governance Analyst,relevant,relevant,data_analytics_bi_decision_support,False,True,3.09,72,False
+gemma4:31b,False,3,Registered Nurse - Med/Surg,not_relevant,not_relevant,not_ise,False,True,2.45,60,False
+gemma4:31b,False,4,Phlebotomy Technician,not_relevant,not_relevant,not_ise,False,True,2.34,60,False
+gemma4:31b,False,5,Senior Software Engineer,not_relevant,not_relevant,not_ise,False,True,1.51,74,False
+gpt-oss:120b,False,0,Performance Improvement Specialist,relevant,relevant,process_performance_quality_improvement,False,True,49.45,190,True
+gpt-oss:120b,False,1,"Coordinator, Perioperative Services",relevant,relevant,operations_capacity_analytics,True,True,10.47,228,False
+gpt-oss:120b,False,2,Data Governance Analyst,relevant,relevant,data_analytics_bi_decision_support,False,True,9.23,190,False
+gpt-oss:120b,False,3,Registered Nurse - Med/Surg,not_relevant,not_relevant,not_ise,False,True,5.89,148,False
+gpt-oss:120b,False,4,Phlebotomy Technician,not_relevant,not_relevant,not_ise,False,True,5.88,120,False
+gpt-oss:120b,False,5,Senior Software Engineer,not_relevant,not_relevant,not_ise,False,True,6.32,133,False
+gpt-oss:20b,False,0,Performance Improvement Specialist,relevant,relevant,process_performance_quality_improvement,False,True,24.21,157,True
+gpt-oss:20b,False,1,"Coordinator, Perioperative Services",relevant,relevant,operations_capacity_analytics,True,True,3.54,162,False
+gpt-oss:20b,False,2,Data Governance Analyst,relevant,relevant,data_analytics_bi_decision_support,False,True,4.54,202,False
+gpt-oss:20b,False,3,Registered Nurse - Med/Surg,not_relevant,not_relevant,not_ise,False,True,1.66,67,False
+gpt-oss:20b,False,4,Phlebotomy Technician,not_relevant,not_relevant,not_ise,False,True,1.56,71,False
+gpt-oss:20b,False,5,Senior Software Engineer,not_relevant,not_relevant,not_ise,False,True,0.59,89,False
+llama3.1:8b,False,0,Performance Improvement Specialist,relevant,relevant,operations_capacity_analytics,False,True,20.25,79,True
+llama3.1:8b,False,1,"Coordinator, Perioperative Services",relevant,relevant,operations_capacity_analytics,True,True,1.46,64,False
+llama3.1:8b,False,2,Data Governance Analyst,relevant,relevant,data_analytics_bi_decision_support,False,True,1.39,64,False
+llama3.1:8b,False,3,Registered Nurse - Med/Surg,not_relevant,not_relevant,not_ise,False,True,1.34,59,False
+llama3.1:8b,False,4,Phlebotomy Technician,not_relevant,not_relevant,not_ise,False,True,0.73,58,False
+llama3.1:8b,False,5,Senior Software Engineer,not_relevant,not_relevant,not_ise,False,True,0.39,50,False
+llama3.3:70b,False,0,Performance Improvement Specialist,relevant,relevant,process_performance_quality_improvement,False,True,31.4,80,True
+llama3.3:70b,False,1,"Coordinator, Perioperative Services",relevant,relevant,operations_capacity_analytics,True,True,8.66,80,False
+llama3.3:70b,False,2,Data Governance Analyst,relevant,relevant,data_analytics_bi_decision_support,False,True,8.2,74,False
+llama3.3:70b,False,3,Registered Nurse - Med/Surg,not_relevant,not_relevant,not_ise,False,True,6.31,65,False
+llama3.3:70b,False,4,Phlebotomy Technician,not_relevant,not_relevant,not_ise,False,True,7.49,72,False
+llama3.3:70b,False,5,Senior Software Engineer,not_relevant,not_relevant,not_ise,False,True,7.03,63,False
+mistral-small3.2:24b,False,0,Performance Improvement Specialist,relevant,relevant,process_performance_quality_improvement,False,True,25.84,81,True
+mistral-small3.2:24b,False,1,"Coordinator, Perioperative Services",relevant,relevant,operations_capacity_analytics,True,True,3.41,81,False
+mistral-small3.2:24b,False,2,Data Governance Analyst,relevant,relevant,data_analytics_bi_decision_support,False,True,3.56,87,False
+mistral-small3.2:24b,False,3,Registered Nurse - Med/Surg,not_relevant,not_relevant,not_ise,False,True,2.64,64,False
+mistral-small3.2:24b,False,4,Phlebotomy Technician,not_relevant,not_relevant,not_ise,False,True,2.7,66,False
+mistral-small3.2:24b,False,5,Senior Software Engineer,not_relevant,not_relevant,not_ise,False,True,1.93,57,False
+olmo-3:32b,False,0,Performance Improvement Specialist,relevant,,,,False,56.62,545,True
+olmo-3:32b,False,1,"Coordinator, Perioperative Services",relevant,,,,False,45.76,842,False
+olmo-3:32b,False,2,Data Governance Analyst,relevant,,,,False,69.75,1311,False
+olmo-3:32b,False,3,Registered Nurse - Med/Surg,not_relevant,not_relevant,not_ise,False,True,105.81,1947,False
+olmo-3:32b,False,4,Phlebotomy Technician,not_relevant,not_relevant,not_ise,False,True,120.19,2189,False
+olmo-3:32b,False,5,Senior Software Engineer,not_relevant,,,,False,23.62,459,False
+olmo-3:7b,False,0,Performance Improvement Specialist,relevant,,,,False,62.97,4669,True
+olmo-3:7b,False,1,"Coordinator, Perioperative Services",relevant,,,,False,5.29,551,False
+olmo-3:7b,False,2,Data Governance Analyst,relevant,,,,False,4.52,589,False
+olmo-3:7b,False,3,Registered Nurse - Med/Surg,not_relevant,,,,False,3.76,481,False
+olmo-3:7b,False,4,Phlebotomy Technician,not_relevant,,,,False,7.72,1045,False
+olmo-3:7b,False,5,Senior Software Engineer,not_relevant,,,,False,4.21,533,False
+phi4:14b,False,0,Performance Improvement Specialist,relevant,relevant,operations_capacity_analytics,False,True,19.57,82,True
+phi4:14b,False,1,"Coordinator, Perioperative Services",relevant,relevant,operations_capacity_analytics,False,True,1.02,81,False
+phi4:14b,False,2,Data Governance Analyst,relevant,relevant,data_analytics_bi_decision_support,False,True,0.98,79,False
+phi4:14b,False,3,Registered Nurse - Med/Surg,not_relevant,not_relevant,not_ise,False,True,0.75,62,False
+phi4:14b,False,4,Phlebotomy Technician,not_relevant,not_relevant,not_ise,False,True,0.83,69,False
+phi4:14b,False,5,Senior Software Engineer,not_relevant,not_relevant,not_ise,False,True,0.82,67,False
+qwen3.5:9b,False,0,Performance Improvement Specialist,relevant,relevant,process_performance_quality_improvement,False,True,16.57,90,True
+qwen3.5:9b,False,1,"Coordinator, Perioperative Services",relevant,relevant,operations_capacity_analytics,True,True,0.91,89,False
+qwen3.5:9b,False,2,Data Governance Analyst,relevant,relevant,data_analytics_bi_decision_support,False,True,0.92,91,False
+qwen3.5:9b,False,3,Registered Nurse - Med/Surg,not_relevant,not_relevant,not_ise,False,True,0.79,83,False
+qwen3.5:9b,False,4,Phlebotomy Technician,not_relevant,not_relevant,not_ise,False,True,0.74,78,False
+qwen3.5:9b,False,5,Senior Software Engineer,not_relevant,not_relevant,not_ise,False,True,0.82,85,False
+qwen3.6:27b,False,0,Performance Improvement Specialist,relevant,relevant,process_performance_quality_improvement,False,True,15.36,85,True
+qwen3.6:27b,False,1,"Coordinator, Perioperative Services",relevant,relevant,operations_capacity_analytics,True,True,1.37,86,False
+qwen3.6:27b,False,2,Data Governance Analyst,relevant,relevant,data_analytics_bi_decision_support,False,True,1.25,91,False
+qwen3.6:27b,False,3,Registered Nurse - Med/Surg,not_relevant,not_relevant,not_ise,False,True,1.07,76,False
+qwen3.6:27b,False,4,Phlebotomy Technician,not_relevant,not_relevant,not_ise,False,True,1.1,78,False
+qwen3.6:27b,False,5,Senior Software Engineer,not_relevant,not_relevant,not_ise,False,True,1.1,82,False
+qwen3.6:35b-a3b,False,0,Performance Improvement Specialist,relevant,relevant,process_performance_quality_improvement,False,True,28.39,94,True
+qwen3.6:35b-a3b,False,1,"Coordinator, Perioperative Services",relevant,relevant,operations_capacity_analytics,True,True,0.78,92,False
+qwen3.6:35b-a3b,False,2,Data Governance Analyst,relevant,relevant,data_analytics_bi_decision_support,False,True,0.62,83,False
+qwen3.6:35b-a3b,False,3,Registered Nurse - Med/Surg,not_relevant,not_relevant,not_ise,False,True,0.56,78,False
+qwen3.6:35b-a3b,False,4,Phlebotomy Technician,not_relevant,not_relevant,not_ise,False,True,0.58,84,False
+qwen3.6:35b-a3b,False,5,Senior Software Engineer,not_relevant,not_relevant,not_ise,False,True,0.64,89,False
