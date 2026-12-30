@@ -1,0 +1,47 @@
+{
+  "reference": "claude",
+  "phase2_n": 326,
+  "positives": 112,
+  "estimate": {
+    "relevant": 1860.22275270605,
+    "hidden_share": 0.8007157782910741
+  },
+  "matches_published_estimator": true,
+  "kish_ess_all": 71.80068201348132,
+  "kish_ess_positives": 11.942531985915377,
+  "largest_positive": {
+    "posting_id": "N006041",
+    "cell": "N|not_relevant|-",
+    "effective_weight": 518.3,
+    "share_of_estimate": 0.27862254627626365
+  },
+  "top5_share_of_estimate": 0.35158871827683885,
+  "leave_one_out": {
+    "min_total": 1341.9227527060502,
+    "max_total": 1853.4218831408327,
+    "min_hidden": 0.7237448707604809,
+    "max_hidden": 0.8046259652378627
+  },
+  "cascade_recall": {
+    "all": 0.4841503888912688,
+    "without_largest_positive": 0.6711471039080774,
+    "leave_one_out_min": 0.4785363479719368,
+    "leave_one_out_max": 0.6711471039080774
+  },
+  "without_big_negative_cells": {
+    "relevant": 1341.9227527060502,
+    "hidden_share": 0.723744870760481
+  },
+  "big_negative_cells": {
+    "N|not_relevant|-": {
+      "n": 40,
+      "positives": 1,
+      "represented": 20732.0
+    },
+    "C|not_relevant|-": {
+      "n": 40,
+      "positives": 0,
+      "represented": 56918.1309353673
+    }
+  }
+}

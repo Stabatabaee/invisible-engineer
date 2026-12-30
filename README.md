@@ -20,7 +20,7 @@ All language models are open-weight and served locally through [Ollama](https://
 | `agentic_pipeline/config/` | Site lists (`sites_pilot.yaml`, `sites_us100.yaml`), the seed list of 108 health systems, and the Navigator's learned navigation recipes |
 | `titlescan/titlescan.py` | TitleScan, the keyword-based title baseline |
 | `codebook/codebook.md` | Relevance codebook, including decision rules R1–R10 |
-| `analysis/` | Sampling, reference labels, evaluation, two-phase estimation, cascade optimization, conformal screening, SPC simulation, skills analysis, figures and supplement tables |
+| `analysis/` | Sampling, reference labels, evaluation, two-phase estimation, influence diagnostics, cascade optimization, conformal screening, SPC simulation, skills analysis, figures and supplement tables |
 | `analysis/results/` | Aggregated result files behind the paper's tables and figures |
 | `docs/crawler_info.html` | Public information page for the crawler's user agent |
 | `data/` | Where runs write snapshots. No posting data is included (see `data/README.md`). |
@@ -35,6 +35,7 @@ All language models are open-weight and served locally through [Ollama](https://
 | 3.5.2 Reference standard and validation | `analysis/silver_standard.py` (five-model panel), `analysis/external_validation.py` (frontier-model reference) |
 | 3.5.3 Classification approaches | `agentic_pipeline/classify_postings.py`, `analysis/baselines.py` (TitleScan+, DescriptionScan, EmbedClass) |
 | 3.6.1 Two-phase large-system estimation | `agentic_pipeline/national_classify.py`, `analysis/national_phase2_sample.py`, `analysis/national_estimates.py` |
+| 3.6.1, 4.2.2 Influence and weight diagnostics (Kish effective sample size, leave-one-out) | `analysis/weight_diagnostics.py` |
 | 3.6.2 Competency and degree analysis | `agentic_pipeline/skills_extract.py`, `analysis/skills_analysis.py` |
 | 3.7.1 Cost-constrained model selection | `analysis/cascade_optimization.py` |
 | 3.7.2 Conformal recall control | `analysis/conformal_screening.py` |
